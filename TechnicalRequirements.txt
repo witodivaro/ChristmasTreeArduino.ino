@@ -1,0 +1,34 @@
+The system must meet the following requirements:
+
+The system must consist of four independently controlled LED circuits, each containing at
+least four LEDs.
+Each circuit must be controlled independently by Arduino.
+The system must implement at least two different lighting effects.
+Switching between lighting effects must be performed using a push button handled by a
+hardware interrupt.
+The LED circuits must be controlled using appropriately designed bipolar transistor keys.
+The entire system must be powered by a 9 V battery.
+The LED circuits must operate independently, without using blocking functions such as
+delay().
+One of the lighting effects must involve simultaneous blinking of the four LED circuits at
+the following frequencies:
+Circuit 1: 0.6 Hz
+Circuit 2: 1.0 Hz
+Circuit 3: 1.3 Hz
+Circuit 4: 2.5 Hz
+All four blinking frequencies must be generated simultaneously and independently.
+
+Electronic Circuit Design and Calculations
+
+The electronic circuit must be designed based on the electrical characteristics of the selected
+components.
+
+The following calculations must be provided:
+Resistance values of the current-limiting resistors in the LED circuits.
+Resistance values of the transistor base resistors.
+Current flowing through each LED branch.
+Collector current for each transistor.
+The calculations must be based on the technical parameters provided in the datasheets of the
+selected LEDs and transistors, including LED forward voltage, forward current and relevant
+transistor parameters.
+The selected component values and circuit configuration must be justified.

@@ -1,0 +1,11 @@
+"Effect descriptions"
+
+Light Mode 1:
+Custom group toggling
+
+Each of the LED groups is toggled with a different frequency.
+
+Light mode 2:
+Simultaneous on/off mode
+
+Each of the LED groups is toggled at a fixed 2Hz frequency.

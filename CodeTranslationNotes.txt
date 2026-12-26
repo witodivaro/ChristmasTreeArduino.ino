@@ -1,0 +1,9 @@
+Code translation
+
+"psk" means load instruction sequence pointer; p standing for load, s for sequence, k for instruction.
+
+"tmrf" means instance.
+
+suffix "yo" means two or more.
+
+prefix "x" means existent (any entity which exists beyond function frame).

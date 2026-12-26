@@ -1,0 +1,1 @@
+The 2-rd from the bottom LED group is split into two parallel circuits to fit each into the maximum load of 9V.

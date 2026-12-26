@@ -1,0 +1,140 @@
+Contents
+
+Of resistance
+I. Determination of necessary transistor base resistor
+II. Determination of LED-group necessary resistor
+
+Of current
+
+III. Transistor base current prediction
+IV. LED-current-prediction
+
+
+–––
+
+I. Determination of necessary transistor base resistor
+
+Transistor Datasheet: https://www.onsemi.com/download/data-sheet/pdf/2n3903-d.pdf
+	"Saturation Voltage" – page 2
+
+Fact|Degree
+–––––––
+Arduino Pin voltage|5V
+Transistor Base Saturation Voltage|0.85V
+Current|0,01
+
+"Necessary resistor"
+
+R=U/I;
+
+U
+=	5-0,85
+=	4,15
+
+I=0,01
+
+U/I=415
+
+t.f.
+"necessary resistor"|415ohm
+
+
+II. Determination of LED-group necessary resistor
+
+LED datasheet: https://us.rs-online.com/m/d/6355b8aba0b01578df0bb7b871ceefd7.pdf
+	Voltage drop (Vf) – page 1
+
+Fact|Degree
+––––––
+Battery voltage|9V
+Led voltage-drop|2V
+Transistor voltage-drop|0,2V
+
+There are 4 series-wired LEDs;
+
+Accumulated LED voltage-drop;
+
+Q*D
+Q=4
+D=8
+
+Acc=8
+
+Accumulated LED voltage-drop|8
+
+[Glow (dimly)]-necessary current|20mA
+
+"Necessary resistor"
+
+V/I
+
+V=
+	V(battery)
+	-Vdrop(acc_led)
+	-Vdrop(trans)
+
+V=
+	9
+	-8
+	-0,2
+=	0,8
+
+I=0,02
+
+R=
+	0,8
+	/0,02
+~=	40
+
+"necessary resistance"|40ohm
+
+
+III. Transistor-base current prediction
+
+Fact|Degree
+–––––––
+Arduino Pin voltage|5V
+Transistor Base Saturation Voltage|0.85V
+Resistance|415
+
+I=U/R
+
+U
+=	5-0,85
+=	4,15
+
+I=
+	4,15/415
+=	0,01
+
+Transistor-base current|10mA
+
+IV. Led-Current Prediction
+
+Fact|Degree
+––––––
+Battery voltage|9V
+Led voltage-drop|2V
+Transistor voltage-drop|0,2V
+Resistance|40ohm
+
+Current
+I=U/R
+
+U=Vbat-Vf(trs)-Vf(led)x4
+U=9
+	-0,2
+	-2*4
+=	0,8
+
+R=40
+
+I=0,8/40
+=0,02
+
+Led-group-current|20mA
+
+
+P.S.
+
+I have no proof of these "formulas", so calculations are arbitrary. Factually, they seem to contradict interpretation of perceived facts: factual 4-LED group can function with ~10K ohm.
